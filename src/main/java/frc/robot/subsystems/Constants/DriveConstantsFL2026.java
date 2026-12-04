@@ -6,7 +6,7 @@ public class DriveConstantsFL2026 extends DriveConstants{
         driveMotorId = 17;
         turnMotorId = 19;
         cancoder = 18;
-        magnetOffset = 0.409668;
+        magnetOffset = 0.40966796875;
         CANbus = "drivebase_2026";
         SwervleCANbus = "drivebase_2026";
     }

@@ -42,6 +42,7 @@ public class Move extends Command {
         this.rightJoystick = rightJoystick;
         this.leftJoystick = leftJoystick;
         this.gyro = gyro;
+        addRequirements(driver);
     }
 
     @Override

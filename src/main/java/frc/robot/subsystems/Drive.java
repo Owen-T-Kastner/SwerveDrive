@@ -76,6 +76,9 @@ public class Drive extends SubsystemBase{
         modules[1].setTurnPosition(ModuleStates[1].angle.getMeasure());
         modules[2].setTurnPosition(ModuleStates[2].angle.getMeasure());
         modules[3].setTurnPosition(ModuleStates[3].angle.getMeasure());
+
+        Logger.recordOutput("vx", chassis.vxMetersPerSecond);
+        Logger.recordOutput("vy", chassis.vyMetersPerSecond);
     }
 
     @Override

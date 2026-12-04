@@ -23,6 +23,7 @@ public class CrabMode extends Command {
 
     public CrabMode(Drive driver) {
         this.modules = driver.modules;
+        addRequirements(driver);
     }
 
     @Override
